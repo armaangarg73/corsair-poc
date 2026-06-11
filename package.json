@@ -1,0 +1,34 @@
+{
+  "name": "Corsair POC",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.1.2",
+      "onFail": "download"
+    }
+  },
+  "dependencies": {
+    "@corsair-dev/cli": "^0.1.19",
+    "@corsair-dev/github": "^0.1.9",
+    "@corsair-dev/gmail": "^0.1.4",
+    "@corsair-dev/mcp": "^0.1.22",
+    "@corsair-dev/slack": "^0.1.4",
+    "@openai/agents": "^0.11.6",
+    "corsair": "^0.1.75",
+    "dotenv": "^17.4.2",
+    "pg": "^8.21.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0"
+  }
+}
